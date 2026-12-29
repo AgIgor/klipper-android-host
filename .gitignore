@@ -1,0 +1,6 @@
+android/build/
+android/vendor/
+old config/
+*.bak
+__pycache__/
+*.jks
